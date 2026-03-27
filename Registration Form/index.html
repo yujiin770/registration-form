@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+ 
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ 
+  <div class="container">
+      <img src="../ID/Image/DatamexLogo.jpg" alt="" height="150px ">
+    <header>Registration Form </header>
+    <form action="" id="myform">
+      <div class="form first">
+        <div class="details personal">
+          <span class="title">Personal Details </span>
+          
+          <div class="fields personal-group">
+            <div class="input-field">
+              <label for="fName"> First Name</label>
+              <input type="text" placeholder="First Name" id="fName" required>
+            </div>
+            <div class="input-field">
+              <label for="mName"> Middle Name</label>
+              <input type="text" placeholder="Middle Name" id="mName" required>
+            </div>
+            <div class="input-field">
+              <label for="lName"> Surname </label>
+              <input type="text" placeholder="Surname" id="lName" required>
+            </div>
+
+            <div class="input-field">
+              <label for="StudentID">StudentID</label>
+              <input type="number" placeholder="Student ID" maxlength="5"  id="StudentID" required>
+            </div> 
+            <div class="input-field">
+              <label for="Course"> Course</label>
+              <input type="text" placeholder="Course" id="Course" required>
+            </div>
+            <div class="input-field">
+              <label for="age"> Age</label>
+              <input type="number" placeholder="Age" id="age" required>
+            </div>
+            <div class="input-field">
+              <label for="Pnumber"> Phone Number</label>
+              <input type="text" placeholder="Phone Number" maxlength="11" id="Pnumber" required>
+            </div>
+
+            <div class="input-field">
+              <label for="Birthdate">Birth Date</label>
+              <input type="date" placeholder="Birth Date" id="Birthdate" required>
+            </div>
+            <div class="input-field">
+              <label for="email"> Email Address</label>
+              <input type="email" placeholder="Email Address" id="email" required>
+            </div>
+
+          </div> 
+        </div>
+
+        <div class="details Address ">
+          <span class="title">Address </span>
+          
+          <div class="fields add">
+            <div class="input-field ">
+              <label for="Hnumber"> House Number</label>
+              <input type="text" placeholder="House Number" id="Hnumber" required>
+            </div>
+            <div class="input-field ">
+              <label for="street"> Street</label>
+              <input type="text" placeholder="Street" id="street" required>
+            </div>
+            <div class="input-field ">
+              <label for="brgy">Brgy.</label>
+              <input type="text" placeholder="Ex. Brgy 67" id="brgy" required>
+            </div> 
+            <div class="input-field ">
+              <label for="city"> City</label>
+              <input type="text" placeholder="City" id="city" required>
+            </div> 
+            <div class="input-field Address">
+              <label for="postal"> Postal</label>
+              <input type="text" placeholder="Postal Code" id="postal" required>
+            </div>
+            
+          </div>
+
+        </div>
+
+        <div class="details emerg">
+          <span class="title">In Case Of In emergency </span>
+          
+          <div class="fields emerg-group">
+            <div class="input-field emerg-indi">
+              <label for="Father-Name"> Guardian Name</label>
+              <input type="text" placeholder="Guardian Name" id="Father-Name" required>
+            </div>
+            <div class="input-field emerg-indi">
+              <label for="Father-Number"> Phone Number</label>
+              <input type="text" placeholder="Phone Number" maxlength="11" id="Father-Number" required>
+            </div>
+             
+            
+          </div>
+
+      </div>
+
+      <div class="details Address">
+        <span class="title">Guardian Address </span>
+        
+        <div class="fields add">
+          <div class="input-field Address">
+            <label for="P-hNumber"> House Number</label>
+            <input type="text" placeholder="House Number" id="P-hNumber">
+          </div>
+          <div class="input-field Address">
+            <label for="P-Street"> Street</label>
+            <input type="text" placeholder="Street" id="P-Street" required>
+          </div>
+          <div class="input-field Address">
+            <label for="P-Brgy">Brgy.</label>
+            <input type="text" placeholder="brgy" id="P-Brgy" required>
+          </div> 
+          <div class="input-field Address">
+            <label for="P-City"> City</label>
+            <input type="text" placeholder="City" id="P-City" required>
+          </div> 
+          <div class="input-field Address">
+            <label for="P-Postal"> Postal</label>
+            <input type="text" placeholder="Postal" id="P-Postal" required>
+          </div>
+          
+        </div>
+        <div class="btn-div">
+          <button type="submit"  class="register-btn">
+            REGISTER
+          </button> 
+          <a href="../ID/index.html" target="_blank" id="ID-style"> Show ID</a> 
+        </div>
+        
+      </form>
+      </div>
+      
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

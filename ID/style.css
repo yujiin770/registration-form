@@ -1,0 +1,244 @@
+*{
+    box-sizing: border-box;
+    padding: 0; margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+:root{
+    --color-white: #fff;
+    --color-black: #000;
+} 
+ body{  
+    background-color: white;
+}
+.container { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 0; 
+    margin: 0; 
+}
+.content { 
+    padding: 15px;
+    display: flex; 
+    gap: 20px; 
+   
+}
+.content img{
+    position: relative;
+    left: 432px;
+}
+.front, .back { 
+    border-radius: 16px;
+    background-color: var(--color-white);
+    width: 550px;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    
+    overflow: hidden;
+    border: 2px solid black;
+}
+.header {
+    width: 100%;
+    height: 160px;
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-brown); 
+    padding: 0px 20px;
+} 
+.header .img {  
+    position: relative;
+    right: 70%;
+    margin: 0px 15px 0px 5px;
+    height: 150px;    
+}
+.img  img {
+    height: 100%;   
+    background-color: white;
+    
+}
+.front-text { 
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    margin: 10px 0px; 
+    height: auto;
+    text-align: center;
+    width: 100%;  
+    color: #1f3169;
+    justify-content: center; 
+    
+} 
+.front-text h1{ 
+    padding: 0;
+    text-transform: uppercase; 
+    font-size: 22px;
+  
+}
+.front-text > p { 
+    max-width: 450px;
+    font-size: 17px;  
+}
+.id-body{  
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-white); 
+    height: 600px; 
+}
+.body-header{ 
+    margin: 20px;
+    text-transform: uppercase ; 
+}
+
+.id-body .img { 
+    border: 3px solid #82000c;
+    padding: 20px;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.id-body .text {  
+    display: flex;
+    width: 450px;
+    flex-direction: column;
+    justify-content: space-evenly;  
+    text-align: left; 
+    height: 300px; 
+     
+}
+.id-body .text h4 { 
+    width: 100px;
+    text-align: right;  
+}
+.text .name { 
+    display: flex; 
+    gap: 50px; 
+     
+    align-items: center;   
+
+}
+.text .name #college { 
+    background-color: #82000c;
+    color: white;
+    width: 30%;
+    text-align: center;
+    margin-left: 150px;
+    padding: 5px 5px 5px 5px;
+    border-radius: 24px
+
+}
+.box1 {
+    display: flex;   
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+.box { 
+    height: 60px;
+    width: 200px;
+    border: 3px solid #000;
+    background-color: #fff;
+    margin: 5px;
+} 
+.footer {
+    background-color: var(--color-brown);
+    height: 50px;
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
+.back-header{
+    padding: 20px 0 0px 0px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    font-size: 21px;   
+}
+.back-header > h3 {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    width: 100%;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 400;  
+}
+.back-header > p {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px; 
+    text-align: center;
+    font-weight: 500; 
+    width: 400px; 
+    margin: 10px; 
+}
+.back-body {
+    font-family: 'Times New Roman', Times, serif;  
+    font-size: 21px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-top: 3px  solid black; 
+    margin: 0px 0px 0px;
+}
+.back-body > p {  
+    text-align: center;
+    border-bottom: 3px  solid black; 
+    width: 100%;
+    text-wrap: 400px; 
+    padding: 10px 0px;   
+    font-family: 'Times New Roman', Times, serif;  
+}  
+.info-text, .contact, .president {
+    width: 100%;
+    text-align: center; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-bottom: 3px solid black;
+}
+.contact {
+    height: 210px;  
+}
+
+.president {
+    height: 150px; 
+}
+.info-text p, .contact p{ 
+    width: 400px;
+    font-family: 'Times New Roman', Times, serif;  
+} 
+.pres {
+    border-bottom: 2px solid black;
+    font-size: 21px !important;
+}
+.president  p { 
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+.back-footer {
+    background-color: var(--color-black);
+    text-align: center;
+    color: var(--color-white);
+    text-transform: uppercase;
+    display: flex;
+    margin: 25px 0px;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+

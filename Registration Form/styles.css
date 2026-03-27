@@ -1,0 +1,173 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 500;
+}
+img{
+  position: relative;
+  left: 40%;
+}
+body{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1f3169;
+  padding: 20px;
+} 
+.container {
+  position: relative; 
+  max-width: 900px;
+  width: 100%;
+  border: 8px solid #720615;
+  border-radius: 24px;
+  padding: 30px;
+  margin: 0 15px;
+  background-color: white;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+
+}
+.container header {
+  position: relative;
+  font-size: 30px;
+  font-weight: 700;
+  color: #1f3169;
+  text-align: center;
+  text-transform: uppercase;
+} 
+
+.container form {
+  position: relative;
+  margin-top: 16px;
+  min-height: 490px; 
+}
+.container form .details {
+  margin-top: 30px;
+}
+.container form .title {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin: 6px 0;
+  color: #333;
+}
+form .fields .input-field {
+  display: flex;
+  width: calc(100% / 3 - 15px);
+  flex-direction: column;
+  margin: 4px 0; 
+  
+}
+.container form .personal-group
+{ 
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;  
+  flex-wrap: wrap;  
+}
+
+.container form .emerg-group
+{
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;  
+  flex-wrap: wrap;   
+}
+form .fields .emerg-indi {
+  display: flex;
+  width: calc(100% / 2 - 15px);
+  flex-direction: column;
+  margin: 4px 0; 
+  
+}
+
+.container form .add {
+  display: flex;
+  align-items: center; 
+  justify-content: space-evenly;  
+  flex-wrap: wrap;  
+}
+ 
+form .fields .emerg
+{
+  display: flex;
+  width: calc(100% / 2 - 15px);
+  flex-direction: column;
+  margin: 4px 0;  
+}
+.input-field label {
+  font-size: 12px;
+  color: #333;
+}
+.input-field input {
+  height: 42px;
+  outline: none;
+  font-size: 14px;
+  font-weight: 400;
+  border: 2px solid #1f3169;
+  padding: 15px;
+  border-radius: 12px;
+  background-color: #EEEEEE;
+  margin: 8px 0;
+  color: #333;
+}
+.input-field input:is(:focus, :valid){
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.13); 
+}
+.input-field input[type="date"]{
+  color: #707070; 
+}
+.input-field input[type="date"]:valid{
+  color: #333;
+}
+.btn-div{
+  display: flex;
+  width: 100%; 
+  margin-top: 20px;
+  justify-content: flex-end;
+  gap: 20px;
+}
+.register-btn { 
+  width: 250px;
+  height: 45px;
+  border-color: #1f3169;
+  font-weight: 700; 
+  cursor: pointer; 
+  color: #1f3169;
+  transition: 0.5s;
+  border-radius: 12px;
+} 
+.register-btn:hover{
+  background-color: #1f3169;
+  color:white;
+}
+.btn-div  a  {
+  border-color: #1f3169;
+  padding: 10px 50px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  color: #1f3169;
+  display: none;
+  transition: 0.5s;
+  border-radius: 12px;
+}
+.btn-div  a:hover{
+  background-color: #1f3169;
+  color:white;
+}
+
+
+
+
+
+
+
+
+
+
+
